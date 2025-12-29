@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>🌟 Trò chơi: Nhận biết con vật và môi trường sống 🌟</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0"/>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div class="particles" id="particles"></div>
+
+<div class="header-section">
+  <h1>🌟 Nhận biết con vật và môi trường sống 🌟</h1>
+  <p class="subtitle">🎯 Kéo từng con vật vào đúng ngôi nhà của nó nhé! 🏠</p>
+  <div class="score-board">
+    <div class="score" id="score">🎮 Điểm: 0/8 ⭐</div>
+  </div>
+  <div class="mode-selector">
+    <button class="mode-btn active" id="normal-mode" onclick="setMode('normal')">🎯 Chế độ học tập</button>
+    <button class="mode-btn" id="free-mode" onclick="setMode('free')">🎨 Chế độ tự do</button>
+  </div>
+</div>
+
+<div class="game-section">
+  <div class="habitats">
+    <div class="habitat" id="farm" 
+         style="background-image: url('images/nhacua.jpg');">
+      <h2>Nhà cửa / Trang trại</h2>
+    </div>
+
+    <div class="habitat" id="forest" 
+         style="background-image: url('images/rungram.jpg');">
+      <h2>Rừng rậm</h2>
+    </div>
+
+    <div class="habitat" id="pond" 
+         style="background-image: url('images/aoho.jpg');">
+      <h2>Ao hồ</h2>
+    </div>
+  </div>
+
+  <div class="animals" id="animals-container">
+    <!-- Các con vật sẽ được tạo bằng JS -->
+  </div>
+</div>
+
+<div class="footer-section">
+  <div class="message" id="message"></div>
+  <button onclick="resetGame()">Chơi lại</button>
+</div>
+
+<!-- JavaScript -->
+<script src="js/audio.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/game.js"></script>
+
+</body>
+</html>
